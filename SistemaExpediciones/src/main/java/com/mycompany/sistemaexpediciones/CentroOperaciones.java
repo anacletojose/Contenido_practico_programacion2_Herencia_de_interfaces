@@ -4,7 +4,6 @@ public class CentroOperaciones {
 
     public static void main(String[] args) {
 
-        // Crear un vehiculo terrestre
         VehiculoTerrestre terrestre =
             new VehiculoTerrestre(
                 "VEH-0001",
@@ -12,7 +11,6 @@ public class CentroOperaciones {
                 42.0
             );
 
-        // Crear un vehiculo acuatico
         VehiculoAcuatico acuatico =
             new VehiculoAcuatico(
                 "VEH-0002",
@@ -20,7 +18,6 @@ public class CentroOperaciones {
                 15.5
             );
 
-        // Utilizar el vehiculo terrestre
         System.out.println("\n=== VEHICULO TERRESTRE ===");
 
         VehiculoComunicado dispositivoTerrestre = terrestre;
@@ -40,7 +37,6 @@ public class CentroOperaciones {
         dispositivoTerrestre.enviarInforme();
 
 
-        // Utilizar el vehiculo acuatico
         System.out.println("\n=== VEHICULO ACUATICO ===");
 
         VehiculoComunicado dispositivoAcuatico = acuatico;
@@ -60,7 +56,6 @@ public class CentroOperaciones {
         dispositivoAcuatico.enviarInforme();
 
 
-        // Validar un numero de registro
         System.out.println("\n=== VALIDACION ===");
 
         System.out.println(
@@ -69,7 +64,6 @@ public class CentroOperaciones {
         );
 
 
-        // Resolver una alerta
         System.out.println("\n=== GESTION DE ALERTAS ===");
 
         GestorAlertas gestor = new GestorAlertas();

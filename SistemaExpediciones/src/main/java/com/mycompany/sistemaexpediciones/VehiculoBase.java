@@ -2,18 +2,19 @@ package com.mycompany.sistemaexpediciones;
 
 public abstract class VehiculoBase implements VehiculoComunicado {
     
-    
     private final String numeroRegistro;
 
     public VehiculoBase(String numeroRegistro) {
 
-        if (!Identificable.validarRegistro(numeroRegistro)) {
-            throw new IllegalArgumentException(
+        if (Identificable.validarRegistro(numeroRegistro)) {
+            this.numeroRegistro = numeroRegistro;
+        } else {
+            this.numeroRegistro = "REGISTRO INVALIDO";
+
+            System.out.println(
                 "El numero de registro no es valido."
             );
         }
-
-        this.numeroRegistro = numeroRegistro;
     }
 
     @Override
