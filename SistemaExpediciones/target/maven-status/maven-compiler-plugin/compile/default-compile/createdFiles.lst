@@ -1,0 +1,12 @@
+com\mycompany\sistemaexpediciones\AlertaAdministrativa.class
+com\mycompany\sistemaexpediciones\VehiculoBase.class
+com\mycompany\sistemaexpediciones\Mantenible.class
+com\mycompany\sistemaexpediciones\CentroOperaciones.class
+com\mycompany\sistemaexpediciones\AlertaOperativa.class
+com\mycompany\sistemaexpediciones\GestorAlertas.class
+com\mycompany\sistemaexpediciones\VehiculoExpedicion.class
+com\mycompany\sistemaexpediciones\VehiculoTerrestre.class
+com\mycompany\sistemaexpediciones\VehiculoComunicado.class
+com\mycompany\sistemaexpediciones\Identificable.class
+com\mycompany\sistemaexpediciones\Reportable.class
+com\mycompany\sistemaexpediciones\VehiculoAcuatico.class
